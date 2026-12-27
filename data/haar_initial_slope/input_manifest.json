@@ -1,0 +1,52 @@
+[
+  {
+    "start_id": "low0",
+    "path": "analysis/study/results/low0.npz",
+    "sha256": "4863d3caf48b8ce702c9c27a873a3de5927ca41a5c9a0b74df44b2eb0cef8e97"
+  },
+  {
+    "start_id": "low1",
+    "path": "analysis/study/results/low1.npz",
+    "sha256": "ab47e293f4c150654bc164ff1937b988f236fe50660a3a07260f33391089d7a5"
+  },
+  {
+    "start_id": "low2",
+    "path": "analysis/study/results/low2.npz",
+    "sha256": "49045ec493033cdfab764adc96b241c38e5b203f2f95ec3c9232ec91786141d9"
+  },
+  {
+    "start_id": "low3",
+    "path": "analysis/study/results/low3.npz",
+    "sha256": "806842eb90bb85e1a49aee58688cdfebb2cdb5096371d83d416b5eeccc0a960a"
+  },
+  {
+    "start_id": "low4",
+    "path": "analysis/study/results/low4.npz",
+    "sha256": "36bebe6f0577913fdf5f623385e3fdd8d456dff3c0c2909b24d20a34863a3b07"
+  },
+  {
+    "start_id": "low5",
+    "path": "data/initial_fields/low5.npz",
+    "sha256": "eacb078cd112dea47f7308705bc85ac09ca676aa8c05312378aeb401640c2396"
+  },
+  {
+    "start_id": "low6",
+    "path": "data/initial_fields/low6.npz",
+    "sha256": "2ea0713930397bbc71f32b37c49f89e7adcbb19908dd3d4a9d706398935a22a9"
+  },
+  {
+    "start_id": "low7",
+    "path": "data/initial_fields/low7.npz",
+    "sha256": "404e9e6161d2a3f2351733e6cbeb9dc9132707fffee2cbfc4ee9698c48505e2f"
+  },
+  {
+    "start_id": "low8",
+    "path": "data/initial_fields/low8.npz",
+    "sha256": "096372ee41a331dd5786b5e6bdd7e4b408d2b1abea29d67c22250a070280f19b"
+  },
+  {
+    "start_id": "low9",
+    "path": "data/initial_fields/low9.npz",
+    "sha256": "1ada36bb3235f158d74337326e9a7d9717d44db923af9cda84bf11dc13e57783"
+  }
+]

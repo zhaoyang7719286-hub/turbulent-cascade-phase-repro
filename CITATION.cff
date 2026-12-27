@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the associated JFM manuscript and Zenodo archive."
+title: "Erasing and regenerating the direction of the turbulent cascade: Code and Archived Data"
+type: software
+authors:
+  - family-names: "Zhao"
+    given-names: "Yang"
+  - family-names: "Zhou"
+    given-names: "Daocheng"
+  - family-names: "Zhang"
+    given-names: "Hongfu"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+keywords:
+  - "isotropic turbulence"
+  - "energy cascade"
+  - "Fourier phase"
+  - "interscale energy flux"
+  - "direct numerical simulation"
+  - "Journal of Fluid Mechanics"

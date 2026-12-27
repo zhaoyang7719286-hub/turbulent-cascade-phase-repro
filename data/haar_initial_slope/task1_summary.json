@@ -1,0 +1,118 @@
+{
+  "status": "complete_requested_masks",
+  "runtime_seconds": 275.12861757599995,
+  "requested_masks": 100,
+  "actual_start_count": 10,
+  "scope": "Total: restricted radius<=8 theory and both matched Monte Carlo derivatives, with full untruncated estimates as additional columns. Band targets: complete all eligible triplets. theory_exact is supplied Eq(4.5) full nonlinear slope; theory_exact_tangent subtracts exact expected radial contribution on same triads.",
+  "metrics": {
+    "112_eq45_vs_full_mc": {
+      "relative_l2": 0.019671365616008907,
+      "pearson": 0.9993224082222855,
+      "mean_relative_abs_error": 0.015307525388779006,
+      "fraction_within_1p96_se": 0.9,
+      "max_abs_z": 2.090747148772833,
+      "count_gt_2se": 2,
+      "rows": 20
+    },
+    "112_eq45_vs_direction_only_mc": {
+      "relative_l2": 0.2604650517064432,
+      "pearson": 0.9966677807328516,
+      "mean_relative_abs_error": 0.25236242653345503,
+      "fraction_within_1p96_se": 0.0,
+      "max_abs_z": 16.19891614646317,
+      "count_gt_2se": 20,
+      "rows": 20
+    },
+    "112_corrected_tangent_vs_mc": {
+      "relative_l2": 0.023852845331687633,
+      "pearson": 0.9989377129918584,
+      "mean_relative_abs_error": 0.021337852244010632,
+      "fraction_within_1p96_se": 0.95,
+      "max_abs_z": 1.9872634098851745,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "122_eq45_vs_full_mc": {
+      "relative_l2": 0.008147256055138326,
+      "pearson": 0.9998579484360718,
+      "mean_relative_abs_error": 0.006836129053252235,
+      "fraction_within_1p96_se": 1.0,
+      "max_abs_z": 1.0324104265781793,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "122_eq45_vs_direction_only_mc": {
+      "relative_l2": 0.2598924914582841,
+      "pearson": 0.9980862417991955,
+      "mean_relative_abs_error": 0.25971343247585,
+      "fraction_within_1p96_se": 0.0,
+      "max_abs_z": 24.01145503577428,
+      "count_gt_2se": 20,
+      "rows": 20
+    },
+    "122_corrected_tangent_vs_mc": {
+      "relative_l2": 0.017749805241751578,
+      "pearson": 0.9993192230798115,
+      "mean_relative_abs_error": 0.015078003143831209,
+      "fraction_within_1p96_se": 1.0,
+      "max_abs_z": 1.8438200816014017,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "233_eq45_vs_full_mc": {
+      "relative_l2": 0.006102490075326815,
+      "pearson": 0.9997113180389512,
+      "mean_relative_abs_error": 0.00449090769326017,
+      "fraction_within_1p96_se": 1.0,
+      "max_abs_z": 1.8202773183460548,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "233_eq45_vs_direction_only_mc": {
+      "relative_l2": 0.25093184873666663,
+      "pearson": 0.999255706881867,
+      "mean_relative_abs_error": 0.25040324741963205,
+      "fraction_within_1p96_se": 0.0,
+      "max_abs_z": 45.54534967951577,
+      "count_gt_2se": 20,
+      "rows": 20
+    },
+    "233_corrected_tangent_vs_mc": {
+      "relative_l2": 0.008935869728752368,
+      "pearson": 0.9994786811947949,
+      "mean_relative_abs_error": 0.006835848909331496,
+      "fraction_within_1p96_se": 0.95,
+      "max_abs_z": 1.9621601293537791,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "total_eq45_vs_full_mc": {
+      "relative_l2": 0.0029473106009524435,
+      "pearson": 0.9999676596620597,
+      "mean_relative_abs_error": 0.0025988212415195802,
+      "fraction_within_1p96_se": 1.0,
+      "max_abs_z": 1.391264309257903,
+      "count_gt_2se": 0,
+      "rows": 20
+    },
+    "total_eq45_vs_direction_only_mc": {
+      "relative_l2": 0.25498035142296877,
+      "pearson": 0.9995223355845558,
+      "mean_relative_abs_error": 0.2552982559747934,
+      "fraction_within_1p96_se": 0.0,
+      "max_abs_z": 77.32444888067742,
+      "count_gt_2se": 20,
+      "rows": 20
+    },
+    "total_corrected_tangent_vs_mc": {
+      "relative_l2": 0.00673788769373715,
+      "pearson": 0.9998250306105011,
+      "mean_relative_abs_error": 0.005063256834036921,
+      "fraction_within_1p96_se": 0.95,
+      "max_abs_z": 2.0981031406713826,
+      "count_gt_2se": 1,
+      "rows": 20
+    }
+  },
+  "archived_60_row_max_abs_error": 1.0720157400667674e-14
+}

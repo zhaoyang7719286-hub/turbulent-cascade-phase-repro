@@ -1,0 +1,26 @@
+{
+  "title": "Code and Archived Data for 'Erasing and regenerating the direction of the turbulent cascade'",
+  "upload_type": "software",
+  "description": "Sanitized reproducibility package accompanying the Journal of Fluid Mechanics manuscript 'Erasing and regenerating the direction of the turbulent cascade' (Y. Zhao, D. Zhou, H. Zhang). Includes archived 64^3 initial fields (Set L and L+), crossed modal-norm/direction reconstruction records, Fourier-band history and endpoint-sensitivity archives, C++/Python exact and Monte Carlo Haar initial-slope decomposition codes, and publication figure scripts.",
+  "creators": [
+    {
+      "name": "Zhao, Yang"
+    },
+    {
+      "name": "Zhou, Daocheng"
+    },
+    {
+      "name": "Zhang, Hongfu"
+    }
+  ],
+  "keywords": [
+    "turbulence",
+    "energy cascade",
+    "Fourier phase",
+    "interscale energy transfer",
+    "Navier-Stokes",
+    "Journal of Fluid Mechanics"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
