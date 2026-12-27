@@ -94,13 +94,6 @@ python3 src/haar_initial_slope/task1.py   --inputs data/initial_fields   --out .
 
 ## External Data Note (JHTDB)
 
-The static high-Reynolds-number ($Re_\lambda pprox 433$) diagnostics in the manuscript use publicly available snapshots from the **Johns Hopkins Turbulence Databases** (`isotropic1024coarse`, https://turbulence.pha.jhu.edu/). Raw JHTDB snapshots and personal authentication tokens are intentionally excluded from this repository; users should obtain an individual JHTDB token directly from JHU to download raw cutouts.
+The static high-Reynolds-number ($Re_\lambda \approx 433$) diagnostics in the manuscript use publicly available snapshots from the **Johns Hopkins Turbulence Databases** (`isotropic1024coarse`, https://turbulence.pha.jhu.edu/). Raw JHTDB snapshots and personal authentication tokens are intentionally excluded from this repository; users should obtain an individual JHTDB token directly from JHU to download raw cutouts.
 
 ---
-
-## Publishing on GitHub & Minting a Zenodo DOI
-
-1. Create a new public repository on GitHub and push the contents of this directory (`git init && git add . && git commit -m "Initial public release v1.0.0"`).
-2. Sign in to [Zenodo](https://zenodo.org/) with your GitHub account, go to **GitHub** settings, and toggle archiving **ON** for this repository.
-3. On GitHub, create a Release tagged `v1.0.0`. Zenodo will automatically archive the snapshot using `.zenodo.json` and mint a permanent DOI (`10.5281/zenodo.XXXXXXX`).
-4. Paste the minted DOI into `DATA_AVAILABILITY_STATEMENT.md` and the manuscript's Data Availability section.
