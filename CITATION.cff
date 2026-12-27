@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or dataset, please cite the associated JFM manuscript and Zenodo archive."
+message: "If you use this code or dataset, please cite the associated JFM manuscript and this repository."
 title: "Erasing and regenerating the direction of the turbulent cascade: Code and Archived Data"
 type: software
 authors:
@@ -19,3 +19,4 @@ keywords:
   - "interscale energy flux"
   - "direct numerical simulation"
   - "Journal of Fluid Mechanics"
+repository-code: "https://github.com/zhaoyang7719286-hub/turbulent-cascade-phase-repro"
